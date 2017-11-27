@@ -1,5 +1,7 @@
 People seem to like the material design footer in [UGWA](https://orbiit.github.io/gunn-web-app/) so I made it easier for people to steal.
 
+[Example](https://sheeptester.github.io/javascripts/footer.html)
+
 # Linking stuff
 You need to link some stuff to your HTML file. Copypaste this into the `<head>` of your HTML:
 ```html
@@ -30,3 +32,10 @@ Also, add this into the `<body>` for each footer item with the same `ID`. The `C
   CONTENT
 </div>
 ```
+
+# Body settings
+You can add a few attributes to the `<body>` tag:
+```html
+<body data-theme="#9C27B0" class="light" data-default="ID">
+```
+There's a light/dark theme which is determined by the `<body>`'s class: `light` or `dark`. `data-theme` specifies the theme colour (for links and selected tab colour), which is by default UGWA red. `data-default` specifies which section to show initially.
