@@ -39,3 +39,37 @@ You can add a few attributes to the `<body>` tag:
 <body data-theme="#9C27B0" class="light" data-default="ID">
 ```
 There's a light/dark theme which is determined by the `<body>`'s class: `light` or `dark`. `data-theme` specifies the theme colour (for links and selected tab colour), which is by default UGWA red. `data-default` specifies which section to show initially.
+
+# Example HTML
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Footer example</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="stylesheet" href="https://sheeptester.github.io/javascripts/footer.css"/>
+    <script src="https://sheeptester.github.io/javascripts/footer.js" charset="utf-8"></script>
+  </head>
+  <body data-theme="#3F51B5" class="light" data-default="home">
+    <div class="section portfolio">
+      <h2>My work</h2>
+      <p>I made a <a href="https://www.youtube.com/results?search_query=lemonade+stand">lemonade stand</a> in 2004 and made $13.</p>
+    </div>
+    <div class="section home">
+      <h2>Welcome to my site!</h2>
+      <p>Here you can find some of my work.</p>
+    </div>
+    <div class="section happymeal">
+      you can advertise fast food companies here
+    </div>
+    <div id="footer">
+      <ul>
+        <li id="portfolio" tabindex="0"><i class="material-icons">folder</i><span>Portfolio</span></li>
+        <li id="home" tabindex="0"><i class="material-icons">home</i><span>Home</span></li>
+        <li id="happymeal" tabindex="0"><i class="material-icons">local_mall</i><span>Happy Meal</span></li>
+      </ul>
+    </div>
+  </body>
+</html>
+```
