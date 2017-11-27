@@ -58,16 +58,17 @@ There's a light/dark theme which is determined by the `<body>`'s class: `light` 
     </div>
     <div class="section home">
       <h2>Welcome to my site!</h2>
-      <p>Here you can find some of my work.</p>
+      <p>Here you can find some of my work and videos.</p>
     </div>
-    <div class="section happymeal">
-      you can advertise fast food companies here
+    <div class="section videos">
+      <h2>My videos</h2>
+      <p>You can find my YouTube channel, which features make-up tutorials and Dragonvale Let's Plays, <a href="https://www.youtube.com/user/jacksepticeye">here</a>.</p>
     </div>
     <div id="footer">
       <ul>
         <li id="portfolio" tabindex="0"><i class="material-icons">folder</i><span>Portfolio</span></li>
         <li id="home" tabindex="0"><i class="material-icons">home</i><span>Home</span></li>
-        <li id="happymeal" tabindex="0"><i class="material-icons">local_mall</i><span>Happy Meal</span></li>
+        <li id="videos" tabindex="0"><i class="material-icons">video_library</i><span>Videos</span></li>
       </ul>
     </div>
   </body>
