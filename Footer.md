@@ -1,0 +1,1 @@
+People seem to like the material design footer in [UGWA](https://orbiit.github.io/gunn-web-app/) so I made it easier for people to steal.
